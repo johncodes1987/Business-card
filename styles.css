@@ -1,0 +1,29 @@
+body {
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;
+    /* 
+    Challenge:
+    Replace the two margin properties with a 
+    single margin shorthand.
+    */
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #06d6a0;
+    color: #073b4c;
+    border-bottom: 6px solid #118ab2;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
